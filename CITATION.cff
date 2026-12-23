@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Minecraft seed map accuracy: map results checked against the real game"
+authors:
+  - name: "chunksout"
+    website: "https://chunksout.com"
+url: "https://chunksout.com/accuracy"
+date-released: "2026-12-23"
+version: "2026.12"
+license: CC-BY-4.0
+keywords:
+  - minecraft
+  - seed map
+  - structure generation
+  - biomes
+  - accuracy
+  - dataset
