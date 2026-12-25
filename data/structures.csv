@@ -1,4 +1,5 @@
 edition,map_version,tested_against,dimension,structure,structure_name,label,shown,shown_and_real,precision,real,real_and_shown,recall,seeds,checked_on
+java,26.4,26.4.1,Overworld,village,Village,checked,8598,8589,0.9989,8589,8589,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,village,Village,checked,161836,161686,0.9990,161697,161686,0.9999,37000,2026-11-18
 java,26.2,26.2,Overworld,village,Village,checked,164760,164628,0.9991,164672,164628,0.9997,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,village,Village,checked,80186,80118,0.9991,80149,80118,0.9996,18000,2026-12-05
@@ -13,13 +14,16 @@ java,1.16.2-1.16.5,1.16.5,Overworld,village,Village,checked,182824,182824,1.0000
 java,1.16-1.16.1,1.16.1,Overworld,village,Village,checked,183484,183484,1.0000,183484,183484,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,village,Village,approximate,178117,167701,0.9415,178369,167701,0.9401,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,village,Village,checked,183243,180709,0.9861,183372,180709,0.9854,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,village,Village,checked,1740,1692,0.9724,1692,1692,1.0000,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,village,Village,checked,23174,22562,0.9735,22563,22562,0.9999,5336,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,village,Village,checked,23818,23231,0.9753,23233,23231,0.9999,5280,2026-11-18
+java,26.4,26.4.1,Overworld,trial_chambers,Trial chamber,checked,35810,35810,1.0000,35810,35810,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,trial_chambers,Trial chamber,checked,663180,663179,0.9999,663179,663179,1.0000,37000,2026-11-18
 java,26.2,26.2,Overworld,trial_chambers,Trial chamber,checked,663089,663089,1.0000,663089,663089,1.0000,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,trial_chambers,Trial chamber,checked,322544,322544,1.0000,322544,322544,1.0000,18000,2026-12-05
 java,1.21.2-1.21.3,1.21.3,Overworld,trial_chambers,Trial chamber,checked,627047,627046,0.9999,627046,627046,1.0000,35000,2026-11-18
 java,1.21-1.21.1,1.21.1,Overworld,trial_chambers,Trial chamber,checked,645003,645003,1.0000,645003,645003,1.0000,36000,2026-11-18
+java,26.4,26.4.1,Overworld,desert_pyramid,Desert pyramid,approximate,725,570,0.7862,595,570,0.9579,2000,2026-12-23
 java,26.3,26.3,Overworld,desert_pyramid,Desert pyramid,approximate,12819,9940,0.7754,10458,9940,0.9504,37000,2026-11-18
 java,26.2,26.2,Overworld,desert_pyramid,Desert pyramid,approximate,12747,9765,0.7660,10239,9765,0.9537,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,desert_pyramid,Desert pyramid,approximate,5950,4574,0.7687,4818,4574,0.9493,18000,2026-12-05
@@ -34,6 +38,7 @@ java,1.16.2-1.16.5,1.16.5,Overworld,desert_pyramid,Desert pyramid,checked,47777,
 java,1.16-1.16.1,1.16.1,Overworld,desert_pyramid,Desert pyramid,checked,47020,47020,1.0000,47020,47020,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,desert_pyramid,Desert pyramid,checked,46629,44815,0.9610,46766,44815,0.9582,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,desert_pyramid,Desert pyramid,checked,48142,48142,1.0000,48142,48142,1.0000,37000,2026-11-18
+java,26.4,26.4.1,Overworld,jungle_pyramid,Jungle temple,approximate,973,792,0.8139,818,792,0.9682,2000,2026-12-23
 java,26.3,26.3,Overworld,jungle_pyramid,Jungle temple,approximate,17478,14597,0.8351,15124,14597,0.9651,37000,2026-11-18
 java,26.2,26.2,Overworld,jungle_pyramid,Jungle temple,approximate,17430,14556,0.8351,15042,14556,0.9676,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,jungle_pyramid,Jungle temple,approximate,8358,6962,0.8329,7225,6962,0.9635,18000,2026-12-05
@@ -48,6 +53,7 @@ java,1.16.2-1.16.5,1.16.5,Overworld,jungle_pyramid,Jungle temple,checked,13140,1
 java,1.16-1.16.1,1.16.1,Overworld,jungle_pyramid,Jungle temple,checked,13080,13080,1.0000,13080,13080,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,jungle_pyramid,Jungle temple,checked,12907,12490,0.9676,12943,12490,0.9650,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,jungle_pyramid,Jungle temple,checked,13021,13021,1.0000,13021,13021,1.0000,37000,2026-11-18
+java,26.4,26.4.1,Overworld,ocean_ruin,Ocean ruin,checked,34498,34491,0.9997,34491,34491,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,ocean_ruin,Ocean ruin,checked,637376,637222,0.9997,637264,637222,0.9999,37000,2026-11-18
 java,26.2,26.2,Overworld,ocean_ruin,Ocean ruin,checked,636181,636025,0.9997,636032,636025,0.9999,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,ocean_ruin,Ocean ruin,checked,313305,313241,0.9997,313243,313241,0.9999,18000,2026-12-05
@@ -62,8 +68,10 @@ java,1.16.2-1.16.5,1.16.5,Overworld,ocean_ruin,Ocean ruin,checked,542825,542825,
 java,1.16-1.16.1,1.16.1,Overworld,ocean_ruin,Ocean ruin,checked,539783,539783,1.0000,539783,539783,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,ocean_ruin,Ocean ruin,checked,802122,784899,0.9785,803654,784899,0.9766,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,ocean_ruin,Ocean ruin,checked,829563,829563,1.0000,829563,829563,1.0000,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,ocean_ruin,Ocean ruin,checked,6827,6645,0.9733,6649,6645,0.9993,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,ocean_ruin,Ocean ruin,checked,92952,90619,0.9749,90655,90619,0.9996,5336,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,ocean_ruin,Ocean ruin,checked,90586,88319,0.9749,88347,88319,0.9996,5279,2026-11-18
+java,26.4,26.4.1,Overworld,ruined_portal,Ruined portal,checked,28870,28703,0.9942,28703,28703,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,ruined_portal,Ruined portal,checked,534188,531234,0.9944,531234,531234,1.0000,37000,2026-11-18
 java,26.2,26.2,Overworld,ruined_portal,Ruined portal,checked,534581,531749,0.9947,531749,531749,1.0000,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,ruined_portal,Ruined portal,checked,259950,258547,0.9946,258547,258547,1.0000,18000,2026-12-05
@@ -76,8 +84,10 @@ java,1.18-1.18.2,1.18.2,Overworld,ruined_portal,Ruined portal,checked,505148,504
 java,1.17-1.17.1,1.17.1,Overworld,ruined_portal,Ruined portal,checked,534313,534313,1.0000,534313,534313,1.0000,37000,2026-11-18
 java,1.16.2-1.16.5,1.16.5,Overworld,ruined_portal,Ruined portal,checked,534282,534282,1.0000,534282,534282,1.0000,37000,2026-11-18
 java,1.16-1.16.1,1.16.1,Overworld,ruined_portal,Ruined portal,checked,534568,534568,1.0000,534568,534568,1.0000,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,ruined_portal,Ruined portal,checked,5589,5589,1.0000,5589,5589,1.0000,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,ruined_portal,Ruined portal,checked,76896,76896,1.0000,76896,76896,1.0000,5336,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,ruined_portal,Ruined portal,checked,76077,76077,1.0000,76077,76077,1.0000,5279,2026-11-18
+java,26.4,26.4.1,Overworld,igloo,Igloo,checked,2286,2281,0.9978,2281,2281,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,igloo,Igloo,checked,42444,42409,0.9991,42416,42409,0.9998,37000,2026-11-18
 java,26.2,26.2,Overworld,igloo,Igloo,checked,42464,42425,0.9990,42426,42425,0.9999,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,igloo,Igloo,checked,20641,20621,0.9990,20621,20621,1.0000,18000,2026-12-05
@@ -92,6 +102,7 @@ java,1.16.2-1.16.5,1.16.5,Overworld,igloo,Igloo,checked,14143,14143,1.0000,14143
 java,1.16-1.16.1,1.16.1,Overworld,igloo,Igloo,checked,14073,14073,1.0000,14073,14073,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,igloo,Igloo,approximate,13683,12990,0.9493,13747,12990,0.9449,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,igloo,Igloo,checked,13561,13561,1.0000,13561,13561,1.0000,37000,2026-11-18
+java,26.4,26.4.1,Overworld,swamp_hut,Witch hut,checked,390,389,0.9974,389,389,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,swamp_hut,Witch hut,checked,7938,7936,0.9997,7943,7936,0.9991,37000,2026-11-18
 java,26.2,26.2,Overworld,swamp_hut,Witch hut,checked,8213,8209,0.9995,8209,8209,1.0000,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,swamp_hut,Witch hut,checked,3780,3780,1.0000,3780,3780,1.0000,18000,2026-12-05
@@ -106,14 +117,17 @@ java,1.16.2-1.16.5,1.16.5,Overworld,swamp_hut,Witch hut,checked,31977,31977,1.00
 java,1.16-1.16.1,1.16.1,Overworld,swamp_hut,Witch hut,checked,32365,32365,1.0000,32365,32365,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,swamp_hut,Witch hut,checked,31073,29716,0.9563,31200,29716,0.9524,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,swamp_hut,Witch hut,checked,32285,32285,1.0000,32285,32285,1.0000,37000,2026-11-18
+java,26.4,26.4.1,Overworld,trail_ruins,Trail ruins,checked,4362,4223,0.9681,4223,4223,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,trail_ruins,Trail ruins,checked,76352,73915,0.9680,73923,73915,0.9998,37000,2026-11-18
 java,26.2,26.2,Overworld,trail_ruins,Trail ruins,checked,76083,73628,0.9677,73631,73628,0.9999,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,trail_ruins,Trail ruins,checked,37076,35916,0.9687,35918,35916,0.9999,18000,2026-12-05
 java,1.21.2-1.21.3,1.21.3,Overworld,trail_ruins,Trail ruins,checked,72029,69760,0.9684,69764,69760,0.9999,35000,2026-11-18
 java,1.21-1.21.1,1.21.1,Overworld,trail_ruins,Trail ruins,checked,74148,71880,0.9694,71881,71880,0.9999,36000,2026-11-18
 java,1.20-1.20.6,1.20.6,Overworld,trail_ruins,Trail ruins,checked,76587,74147,0.9681,74152,74147,0.9999,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,trail_ruins,Trail ruins,checked,771,758,0.9831,758,758,1.0000,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,trail_ruins,Trail ruins,checked,5264,5146,0.9775,5146,5146,1.0000,2525,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,trail_ruins,Trail ruins,checked,5683,5558,0.9780,5558,5558,1.0000,2826,2026-11-18
+java,26.4,26.4.1,Overworld,monument,Ocean monument,checked,3780,3769,0.9970,3774,3769,0.9986,2000,2026-12-23
 java,26.3,26.3,Overworld,monument,Ocean monument,checked,68723,68712,0.9998,68786,68712,0.9989,37000,2026-11-18
 java,26.2,26.2,Overworld,monument,Ocean monument,checked,69075,69066,0.9998,69142,69066,0.9989,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,monument,Ocean monument,checked,34221,34219,0.9999,34262,34219,0.9987,18000,2026-12-05
@@ -128,8 +142,10 @@ java,1.16.2-1.16.5,1.16.5,Overworld,monument,Ocean monument,approximate,28648,28
 java,1.16-1.16.1,1.16.1,Overworld,monument,Ocean monument,approximate,28569,28569,1.0000,31082,28569,0.9191,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,monument,Ocean monument,approximate,27643,27643,1.0000,30020,27643,0.9208,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,monument,Ocean monument,approximate,28843,28843,1.0000,31411,28843,0.9182,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,monument,Ocean monument,approximate,583,506,0.8679,507,506,0.9980,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,monument,Ocean monument,approximate,3891,3569,0.9172,3573,3569,0.9988,2525,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,monument,Ocean monument,approximate,4307,3929,0.9122,3931,3929,0.9994,2826,2026-11-18
+java,26.4,26.4.1,Overworld,buried_treasure,Buried treasure,checked,12237,12236,0.9999,12236,12236,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,buried_treasure,Buried treasure,checked,228901,228625,0.9987,228648,228625,0.9998,37000,2026-11-18
 java,26.2,26.2,Overworld,buried_treasure,Buried treasure,checked,229492,229400,0.9995,229409,229400,0.9999,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,buried_treasure,Buried treasure,checked,111553,111504,0.9995,111510,111504,0.9999,18000,2026-12-05
@@ -144,8 +160,10 @@ java,1.16.2-1.16.5,1.16.5,Overworld,buried_treasure,Buried treasure,checked,2492
 java,1.16-1.16.1,1.16.1,Overworld,buried_treasure,Buried treasure,checked,248217,248217,1.0000,248217,248217,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,buried_treasure,Buried treasure,approximate,237553,175511,0.7388,241841,175511,0.7257,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,buried_treasure,Buried treasure,checked,248610,248610,1.0000,248610,248610,1.0000,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,buried_treasure,Buried treasure,checked,17002,16828,0.9897,16855,16828,0.9983,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,buried_treasure,Buried treasure,checked,98061,97196,0.9911,97359,97196,0.9983,2230,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,buried_treasure,Buried treasure,checked,102327,101445,0.9913,101607,101445,0.9984,2336,2026-11-18
+java,26.4,26.4.1,Overworld,shipwreck,Shipwreck,checked,24696,24687,0.9996,24687,24687,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,shipwreck,Shipwreck,checked,457612,457483,0.9997,457497,457483,0.9999,37000,2026-11-18
 java,26.2,26.2,Overworld,shipwreck,Shipwreck,checked,457506,457421,0.9998,457425,457421,0.9999,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,shipwreck,Shipwreck,checked,224505,224460,0.9997,224460,224460,1.0000,18000,2026-12-05
@@ -160,8 +178,10 @@ java,1.16.2-1.16.5,1.16.5,Overworld,shipwreck,Shipwreck,checked,398486,398486,1.
 java,1.16-1.16.1,1.16.1,Overworld,shipwreck,Shipwreck,checked,396185,396185,1.0000,396185,396185,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,shipwreck,Shipwreck,checked,894452,874977,0.9782,898397,874977,0.9739,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,shipwreck,Shipwreck,checked,926185,926185,1.0000,926185,926185,1.0000,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,shipwreck,Shipwreck,approximate,4828,2795,0.5789,2795,2795,1.0000,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,shipwreck,Shipwreck,approximate,66845,38438,0.5750,38438,38438,1.0000,5336,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,shipwreck,Shipwreck,approximate,64975,37513,0.5773,37513,37513,1.0000,5279,2026-11-18
+java,26.4,26.4.1,Overworld,mansion,Woodland mansion,checked,160,158,0.9875,158,158,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,mansion,Woodland mansion,checked,1509,1479,0.9801,1480,1479,0.9993,18000,2026-11-18
 java,26.2,26.2,Overworld,mansion,Woodland mansion,checked,1542,1518,0.9844,1518,1518,1.0000,18000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,mansion,Woodland mansion,checked,1484,1449,0.9764,1449,1449,1.0000,18000,2026-12-05
@@ -178,6 +198,7 @@ java,1.15.x,1.15.2,Overworld,mansion,Woodland mansion,checked,431,431,1.0000,431
 java,1.14.x,1.14.4,Overworld,mansion,Woodland mansion,checked,451,451,1.0000,451,451,1.0000,37000,2026-11-18
 bedrock,26.50-26.60,1.26.61.1,Overworld,mansion,Woodland mansion,hidden,278,97,0.3489,97,97,1.0000,3490,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,mansion,Woodland mansion,hidden,277,105,0.3790,105,105,1.0000,3713,2026-11-18
+java,26.4,26.4.1,Overworld,mineshaft,Mineshaft,checked,179522,175388,0.9769,175388,175388,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,mineshaft,Mineshaft,checked,3334549,3258025,0.9770,3258025,3258025,1.0000,37000,2026-11-18
 java,26.2,26.2,Overworld,mineshaft,Mineshaft,checked,3330310,3254745,0.9773,3254745,3254745,1.0000,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,mineshaft,Mineshaft,checked,1620177,1582923,0.9770,1582923,1582923,1.0000,18000,2026-12-05
@@ -192,8 +213,10 @@ java,1.16.2-1.16.5,1.16.5,Overworld,mineshaft,Mineshaft,checked,3333037,3333037,
 java,1.16-1.16.1,1.16.1,Overworld,mineshaft,Mineshaft,checked,3330146,3330146,1.0000,3330146,3330146,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,mineshaft,Mineshaft,checked,3239265,3239265,1.0000,3239265,3239265,1.0000,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,mineshaft,Mineshaft,checked,3325934,3325934,1.0000,3325934,3325934,1.0000,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,mineshaft,Mineshaft,checked,21914,21914,1.0000,21914,21914,1.0000,384,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,mineshaft,Mineshaft,checked,300177,300177,1.0000,300177,300177,1.0000,5328,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,mineshaft,Mineshaft,checked,297527,297527,1.0000,297527,297527,1.0000,5274,2026-11-18
+java,26.4,26.4.1,Overworld,pillager_outpost,Pillager outpost,checked,1229,1229,1.0000,1229,1229,1.0000,2000,2026-12-23
 java,26.3,26.3,Overworld,pillager_outpost,Pillager outpost,checked,23590,23559,0.9986,23564,23559,0.9997,37000,2026-11-18
 java,26.2,26.2,Overworld,pillager_outpost,Pillager outpost,checked,23987,23966,0.9991,23967,23966,0.9999,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,pillager_outpost,Pillager outpost,checked,11549,11539,0.9991,11539,11539,1.0000,18000,2026-12-05
@@ -208,8 +231,10 @@ java,1.16.2-1.16.5,1.16.5,Overworld,pillager_outpost,Pillager outpost,checked,19
 java,1.16-1.16.1,1.16.1,Overworld,pillager_outpost,Pillager outpost,checked,19521,19521,1.0000,19521,19521,1.0000,37000,2026-11-18
 java,1.15.x,1.15.2,Overworld,pillager_outpost,Pillager outpost,approximate,26583,24526,0.9226,26573,24526,0.9229,36000,2026-11-18
 java,1.14.x,1.14.4,Overworld,pillager_outpost,Pillager outpost,checked,27440,27323,0.9957,27418,27323,0.9965,37000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,pillager_outpost,Pillager outpost,checked,438,427,0.9748,427,427,1.0000,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,pillager_outpost,Pillager outpost,checked,6076,5938,0.9772,5939,5938,0.9998,5336,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,pillager_outpost,Pillager outpost,checked,6117,5999,0.9807,5999,5999,1.0000,5279,2026-11-18
+java,26.4,26.4.1,Overworld,ancient_city,Ancient city,checked,2474,2413,0.9753,2470,2413,0.9769,2000,2026-12-23
 java,26.3,26.3,Overworld,ancient_city,Ancient city,checked,45209,44179,0.9772,45182,44179,0.9778,37000,2026-11-18
 java,26.2,26.2,Overworld,ancient_city,Ancient city,checked,45313,44258,0.9767,45300,44258,0.9769,37000,2026-11-18
 java,1.21.4-26.1,26.1.2,Overworld,ancient_city,Ancient city,checked,22072,21550,0.9763,22038,21550,0.9778,18000,2026-12-05
@@ -218,8 +243,12 @@ java,1.21-1.21.1,1.21.1,Overworld,ancient_city,Ancient city,checked,43816,42845,
 java,1.20-1.20.6,1.20.6,Overworld,ancient_city,Ancient city,checked,44747,43768,0.9781,44825,43768,0.9764,37000,2026-11-18
 java,1.19.3-1.19.4,1.19.4,Overworld,ancient_city,Ancient city,checked,44758,43767,0.9778,44783,43767,0.9773,36000,2026-11-18
 java,1.19-1.19.2,1.19.2,Overworld,ancient_city,Ancient city,checked,44199,43203,0.9774,44210,43203,0.9772,36000,2026-11-18
+bedrock,26.70-26.71,1.26.71.1,Overworld,ancient_city,Ancient city,checked,471,471,1.0000,471,471,1.0000,385,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Overworld,ancient_city,Ancient city,checked,5756,5756,1.0000,5756,5756,1.0000,5336,2026-11-18
 bedrock,26.30-26.45,1.26.45.1,Overworld,ancient_city,Ancient city,checked,5872,5871,0.9998,5871,5871,1.0000,5279,2026-11-18
+java,26.4,26.4.1,Overworld,abandoned_camp,Abandoned camp,checked,5536,5531,0.9990,5531,5531,1.0000,1000,2026-12-24
+java,26.3,26.3,Overworld,abandoned_camp,Abandoned camp,checked,5521,5514,0.9987,5515,5514,0.9998,1000,2026-12-24
+java,26.4,26.4.1,Overworld,stronghold,Stronghold,checked,25600,25566,0.9986,25600,25566,0.9986,200,2026-12-23
 java,26.3,26.3,Overworld,stronghold,Stronghold,checked,25600,25530,0.9972,25600,25530,0.9972,200,2026-11-24
 java,26.2,26.2,Overworld,stronghold,Stronghold,checked,25600,25595,0.9998,25600,25595,0.9998,200,2026-11-24
 java,1.21.4-26.1,26.1.2,Overworld,stronghold,Stronghold,checked,76800,76800,1.0000,76800,76800,1.0000,600,2026-12-05
@@ -234,6 +263,7 @@ java,1.16.2-1.16.5,1.16.5,Overworld,stronghold,Stronghold,checked,25600,25600,1.
 java,1.16-1.16.1,1.16.1,Overworld,stronghold,Stronghold,checked,25600,25600,1.0000,25600,25600,1.0000,200,2026-11-24
 java,1.15.x,1.15.2,Overworld,stronghold,Stronghold,checked,25600,25600,1.0000,25600,25600,1.0000,200,2026-11-24
 java,1.14.x,1.14.4,Overworld,stronghold,Stronghold,checked,25600,25600,1.0000,25600,25600,1.0000,200,2026-11-24
+java,26.4,26.4.1,Nether,fortress,Nether fortress,checked,15732,15732,1.0000,15732,15732,1.0000,1000,2026-12-23
 java,26.3,26.3,Nether,fortress,Nether fortress,checked,12557,12556,0.9999,12556,12556,1.0000,800,2026-11-22
 java,26.2,26.2,Nether,fortress,Nether fortress,checked,9550,9550,1.0000,9550,9550,1.0000,600,2026-11-22
 java,1.21.4-26.1,26.1.2,Nether,fortress,Nether fortress,checked,9488,9488,1.0000,9488,9488,1.0000,600,2026-12-05
@@ -243,8 +273,10 @@ java,1.20-1.20.6,1.20.6,Nether,fortress,Nether fortress,checked,9488,9488,1.0000
 java,1.19.3-1.19.4,1.19.4,Nether,fortress,Nether fortress,checked,9597,9596,0.9998,9596,9596,1.0000,600,2026-11-22
 java,1.19-1.19.2,1.19.2,Nether,fortress,Nether fortress,checked,9536,9536,1.0000,9536,9536,1.0000,600,2026-11-22
 java,1.18-1.18.2,1.18.2,Nether,fortress,Nether fortress,checked,9525,9525,1.0000,9525,9525,1.0000,600,2026-11-22
+bedrock,26.70-26.71,1.26.71.1,Nether,fortress,Nether fortress,checked,271,271,1.0000,271,271,1.0000,120,2026-12-24
 bedrock,26.50-26.60,1.26.61.1,Nether,fortress,Nether fortress,checked,247,247,1.0000,247,247,1.0000,120,2026-11-22
 bedrock,26.30-26.45,1.26.45.1,Nether,fortress,Nether fortress,checked,264,264,1.0000,264,264,1.0000,120,2026-11-22
+java,26.4,26.4.1,Nether,bastion_remnant,Bastion remnant,checked,16236,16236,1.0000,16236,16236,1.0000,1000,2026-12-23
 java,26.3,26.3,Nether,bastion_remnant,Bastion remnant,checked,12951,12951,1.0000,12952,12951,0.9999,800,2026-11-22
 java,26.2,26.2,Nether,bastion_remnant,Bastion remnant,checked,9750,9750,1.0000,9750,9750,1.0000,600,2026-11-22
 java,1.21.4-26.1,26.1.2,Nether,bastion_remnant,Bastion remnant,checked,9657,9657,1.0000,9657,9657,1.0000,600,2026-12-05
@@ -254,6 +286,7 @@ java,1.20-1.20.6,1.20.6,Nether,bastion_remnant,Bastion remnant,checked,9657,9657
 java,1.19.3-1.19.4,1.19.4,Nether,bastion_remnant,Bastion remnant,checked,9643,9643,1.0000,9644,9643,0.9998,600,2026-11-22
 java,1.19-1.19.2,1.19.2,Nether,bastion_remnant,Bastion remnant,checked,9604,9604,1.0000,9604,9604,1.0000,600,2026-11-22
 java,1.18-1.18.2,1.18.2,Nether,bastion_remnant,Bastion remnant,checked,9628,9628,1.0000,9628,9628,1.0000,600,2026-11-22
+java,26.4,26.4.1,End,end_city,End city,checked,2111,2111,1.0000,2111,2111,1.0000,1000,2026-12-23
 java,26.3,26.3,End,end_city,End city,checked,1299,1299,1.0000,1299,1299,1.0000,600,2026-11-22
 java,26.2,26.2,End,end_city,End city,checked,1270,1270,1.0000,1270,1270,1.0000,600,2026-11-22
 java,1.21.4-26.1,26.1.2,End,end_city,End city,checked,1315,1315,1.0000,1315,1315,1.0000,600,2026-12-05
